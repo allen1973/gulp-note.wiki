@@ -10,10 +10,6 @@
 [Gulp 學習 3 - 打包壓縮 HTML](http://www.oxxostudio.tw/articles/201503/gulp-3-compress-html.html)
 [Gulp 學習 4 - 建立 SCSS/SASS 編輯環境](http://www.oxxostudio.tw/articles/201503/gulp-4-scss-sass.html)
 
-參考資料：
-
-SCSS/SASS
-fire.app
 [SCSS 安裝與執行](http://www.oxxostudio.tw/articles/201406/scss-01-install.html)
 [解決中文註解發生錯誤](http://jsnwork.kiiuo.com/archives/1723/sass-scss-compass-susy2-ruby-%E8%A7%A3%E6%B1%BA%E4%B8%AD%E6%96%87%E8%A8%BB%E8%A7%A3%E7%99%BC%E7%94%9F%E9%8C%AF%E8%AA%A4)
 
